@@ -1,0 +1,151 @@
+.sliders,
+.sliders_img {
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.sliders__content,
+.sliders-img__content {
+    width: 100%;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+
+.swiper-slide-active .slide_burger,
+.swiper-slide-active .slide_chess,
+.swiper-slide-active .slide_like,
+.swiper-slide-active .slide-fire {
+    transform: scale(1.07);
+}
+
+.sliders__content .swiper,
+.sliders-img__content .swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-pagination-bullet {
+    background: #fff;
+    opacity: .5;
+    width: 10px;
+    height: 10px;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    transform: scale(1.1);
+}
+
+.slider-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.slider-image:hover {
+    transform: scale(1.05);
+}
+
+.sliders-img__content .swiper {
+    padding-bottom: 35px;
+}
+
+
+@media (max-width:1230px) {
+    .sliders,
+    .sliders_img {
+        width: 94vw;
+        margin-bottom: 60px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .slide {
+        height: 300px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .slide__info {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .slide_burger {
+        width: 220px;
+        left: -10px;
+    }
+    .slide__info {
+        margin-right: 0px;
+    }
+}
+
+@media (max-width: 768px) {
+    .slide {
+        height: 260px;
+        padding: 0 20px;
+    }
+
+    .slide-title {
+        font-size: 34px;
+    }
+
+    .slide-dest {
+        font-size: 20px;
+    }
+
+    .slide_burger {
+        width: 180px;
+        left: -8px;
+    }
+
+    /* скрыть стрелки */
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .slider-image {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slide {
+        height: 220px;
+    }
+
+    .slide-title {
+        font-size: 26px;
+    }
+
+    .slide-dest {
+        font-size: 18px;
+    }
+
+    .slide_burger {
+        width: 140px;
+    }
+
+    .slider-image {
+        height: 120px;
+        border-radius: 16px;
+    }
+}

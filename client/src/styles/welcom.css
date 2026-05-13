@@ -1,0 +1,148 @@
+.welcom {
+    margin-bottom: 50px;
+    padding: 0 20px;
+}
+
+.welcom .title {
+    margin-bottom: 70px;
+}
+
+.welcom__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcom__img {
+    width: 50%;
+    flex-shrink: 0;
+}
+
+.welcom__img img {
+    width: 100%;
+    border-radius: 30px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.welcom__container .desc {
+    width: 40%;
+    line-height: 25px;
+    text-align: justify;
+}
+
+@media (max-width: 1024px) {
+    .welcom {
+        margin-bottom: 40px;
+    }
+    
+    .welcom .title {
+        margin-bottom: 50px;
+        font-size: 2.5rem;
+    }
+    
+    .welcom__container {
+        gap: 30px;
+    }
+    
+    .welcom__container .desc {
+        line-height: 32px;
+        font-size: 1.1rem;
+    }
+}
+@media (max-width: 768px) {
+    .welcom {
+        margin-bottom: 30px;
+        padding: 0 15px;
+    }
+    
+    .welcom .title {
+        margin-bottom: 40px;
+        font-size: 2rem;
+    }
+    
+    .welcom__container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .welcom__img {
+        width: 80%;
+        order: -1; 
+    }
+    
+    .welcom__container .desc {
+        width: 100%;
+        line-height: 30px;
+        font-size: 1rem;
+        text-align: left;
+    }
+}
+@media (max-width: 576px) {
+    .welcom {
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+    
+    .welcom .title {
+        margin-bottom: 30px;
+        font-size: 1.8rem;
+    }
+    
+    .welcom__container {
+        gap: 25px;
+    }
+    
+    .welcom__img {
+        width: 100%;
+    }
+    
+    .welcom__img img {
+        border-radius: 20px;
+    }
+    
+    .welcom__container .desc {
+        line-height: 28px;
+        font-size: 0.95rem;
+        text-align: justify;
+    }
+}
+
+@media (max-width: 425px) {
+    .welcom .title {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+    }
+    
+    .welcom__container {
+        gap: 20px;
+    }
+    
+    .welcom__container .desc {
+        line-height: 26px;
+        font-size: 0.9rem;
+    }
+    
+    .welcom__img img {
+        border-radius: 15px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .welcom {
+        max-width: 1400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .welcom__container {
+        gap: 60px;
+    }
+    
+    .welcom__container .desc {
+        font-size: 1.2rem;
+        line-height: 40px;
+    }
+}

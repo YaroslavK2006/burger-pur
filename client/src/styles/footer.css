@@ -1,0 +1,77 @@
+.footer, .coopirite{
+    background-color: #EAF1FE;
+}
+.footer__content .title{
+    margin-bottom: 30px;
+
+}
+.footer__content {
+    display: flex;
+    padding: 50px;
+    box-sizing: border-box;
+    align-items: start;
+    gap: 100px;
+}
+.footer__info {
+    width: 300px;
+}
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-list__item {
+    width: 220px;
+}
+.foote__contacts {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+.footer__map {
+    width: 500px;
+    height: 250px;
+}
+.footer__map iframe{
+    height: 100%;
+}
+
+.coopirite{
+    text-align: center;
+    padding: 20px 0;
+}
+
+@media (max-width: 1180px) {
+    .footer__content {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer__map{
+        width: 300px;
+    }
+    
+}
+
+@media (max-width: 420px) {
+    
+    .coopirite .desc{
+        font-size: 15px;
+    }
+    .foote__contacts {
+        width: 200px;
+    }
+    .footer__info {
+        width: 200px;
+    }
+    
+}

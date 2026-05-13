@@ -1,0 +1,148 @@
+.production__card{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.production__cards {
+  display: grid;
+  grid-auto-flow: row;
+  grid-template-columns: repeat(auto-fill, minmax(206px, 1fr));
+  justify-content: start; 
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.production-card__info .desc{
+    max-height: 60px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.production-card__info {
+    padding: 56px 28px 5px 28px;
+    border: 1px solid #F2EEEE;
+    border-radius: 30px;
+}
+
+.production__img{
+    max-width: 200px;
+    height: 135px;
+    position: absolute;
+    top: -60px;
+}
+
+.production__card{
+    position: relative;
+}
+
+.production__card .title{
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.production-card__container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.tag{
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    top: -70px;
+    right: 0;
+}
+
+.production-card__container_count{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.production-card__container_count .button_red {
+    position: absolute;
+    top: -60px;
+    left: 0;
+}
+
+.production-modal__content {
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+.production-modal__info {
+    width: 50%;
+    max-width: 500px;
+}
+
+.production-modal__info .title_md {
+    margin-bottom: 25px;
+}
+
+.production-modal__info .title_sm {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.production-modal__info .button {
+    margin: 30px 0;
+}
+
+.production-modal__img {
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.production-modal__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+}
+
+@media (max-width: 915px) {
+    .production-modal__content {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .production-modal__info {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        order: 2;
+    }
+
+    .production-modal__img {
+        width: 280px;
+        order: 1;
+    }
+    
+    .production-modal__info .button {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .production-modal__content {
+        padding: 20px 15px;
+    }
+
+    .production-modal__img {
+        width: 220px;
+    }
+
+    .production-modal__info .title_md {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+}

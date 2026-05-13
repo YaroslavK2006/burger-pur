@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+@import url('styles/sidebar.css');
+@import url('styles/header.css');
+@import url('styles/category.css');
+@import url('styles/production.css');
+@import url('styles/sliders.css');
+@import url("styles/map.css");
+@import url('styles/welcom.css');
+@import url('styles/footer.css');
+@import url('styles/profile.css');
+@import url('styles/cart.css');
+@import url('styles/modal.css');
+@import url('styles/notification.css');
+@import url('styles/banner.css');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #EAF1FE;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.content {
+    flex: 1; 
+    background: #fff;
+    border-radius: 35px;
+    margin: 50px 60px 50px 0;
+    box-sizing: border-box;
+    transition: margin 0.3s ease, border-radius 0.3s ease;
+}
+
+.wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+@media (max-width: 1480px) {
+  .content {
+    margin: 20px;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .content {
+    margin: 10px;
+    border-radius: 15px;
+  }
+
+  .wrap {
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+.title {
+    font-family: "League Spartan", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.title_lg {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.title_md {
+    font-size: 24px;
+}
+
+.title_sm {
+    font-size: 15px;
+}
+
+.title_right {
+    text-align: right;
+}
+
+.title_center {
+    text-align: center;
+}
+
+.title_md-sm {
+    font-size: 24px;
+    font-weight: 1000;
+}
+
+.desc {
+    font-family: "League Spartan", sans-serif;
+}
+
+.desc_md {
+    font-size: 19px;
+}
+
+.desc_sm {
+    font-size: 15px;
+}
+
+.desc_gray {
+    color: #898686;
+}
+
+.desc_black {
+    font-weight: 900;
+}
+
+.button-primary {
+    background-color: #7e57c2;
+    border-radius: 8px;
+    padding: 14px;
+    width: 100%;
+    color: #000;
+}
+
+.button-primary:hover {
+  background-color: #6a4aa8;
+  color: #fff;
+}
+
+.button {
+    border: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+}
+
+.button_black {
+    background-color: #000;
+    color: #fff;
+}
+
+.button_cercle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+}
+
+.button_purpule {
+    background-color: #AB97F3;
+    padding: 11px; 
+    border-radius: 30px;
+}
+
+.button_red {
+    border: 3px solid #DF4545;
+    font-size: 15px;
+    font-weight: 900;
+    color: #DF4545;
+}
+
+.link {
+    text-align: center;
+}
+
+.link_red {
+    color: #DF4545;
+}
+
+
+
+.info-message {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ffcdd2;
+  font-size: 14px;
+}
+
+
+.map-widget-layout-view__layout, .popup__content{
+    display: none !important;
+}
+

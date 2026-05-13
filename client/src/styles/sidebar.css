@@ -1,0 +1,146 @@
+.sidebar {
+    width: 280px; 
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    background-color: #EAF1FE;
+    overflow-y: auto;
+}
+
+.sidebar__avatar {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sidebar-avatar__img {
+    width: 80px;
+    height: 80px;
+    background-color: #fff;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+.sidebar-avatar__img img{
+    width: 60px;
+    border-radius: 12px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.sidebar__list{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px auto 50px 30px;
+}
+.sidebar-list__item a {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.sidebar-item__icon {
+    width: 46px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background-color: #fff;
+}
+
+.sidebar-avatar__img img{
+    width: 95%;
+}
+
+.sidebare__delivery{
+    width: 150px;
+    margin: 0 auto;
+}
+
+.sidebare__delivery img{
+    width: 100%;
+}
+
+.sidebar-list__item_active {
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    width: 95%;
+}
+
+.sidebar-list__item_active .sidebar-item__icon {
+    background-color: #DF4545;
+}
+
+.sidebar-list__item_active {
+    background: #FF5454;
+}
+
+.sidebar-list__item_active a {
+    color: white;
+}
+
+.sidebar-list__item_active .sidebar-item__icon img {
+    filter: brightness(0) invert(1); 
+}
+
+.burger {
+    display: none;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 9999;
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 60px;
+}
+
+.sidebar-item__icon img{
+    width: 60%;
+}
+
+@media (max-width: 1480px) {
+
+  .sidebar {
+    position: fixed !important;
+    left: -280px;    
+    top: 0;
+    height: 100vh;
+    width: 280px;
+    background-color: #EAF1FE;
+    transition: left 0.3s ease;
+    z-index: 5000;
+  }
+
+  .sidebar.sidebar_open {
+    left: 0 !important;   
+  }
+
+  .burger {
+    display: block;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 6000;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+@media (min-width: 1481px) {
+  .burger {
+    display: none;
+  }
+
+  .sidebar {
+    position: sticky;
+    left: 0;
+  }
+}
+

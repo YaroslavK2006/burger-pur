@@ -1,0 +1,36 @@
+.banner {
+    width: 100%;
+    height: 340px;
+    background: #AB97F3;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px;
+}
+
+
+.banner img {
+    height: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+@media (max-width:1230px) {
+    .banner {
+        width: 94vw;
+        margin-bottom: 60px;
+    }
+
+    .banner img {
+        height: 250px;
+        object-fit: contain;
+    }
+}
+
+@media (max-width:570px) {
+    .banner{
+        display: none;
+    }
+    
+}

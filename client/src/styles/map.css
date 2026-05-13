@@ -1,0 +1,14 @@
+.map{
+    margin-bottom: 100px;
+}
+.map .title{
+    margin-bottom: 70px;
+}
+.map__map{
+    width: 100%;
+}
+
+.map__map img{
+    width: 100%;
+}
+
